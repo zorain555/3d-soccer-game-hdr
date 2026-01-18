@@ -1,0 +1,5 @@
+{
+  "name": "Pro Soccer 3D: HDR Edition",
+  "description": "A high-fidelity 3D soccer experience featuring advanced AI ball pursuit, HDR visuals, and comprehensive game settings. Built with React Three Fiber.",
+  "requestFramePermissions": []
+}
